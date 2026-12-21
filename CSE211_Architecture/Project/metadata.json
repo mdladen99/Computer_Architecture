@@ -1,0 +1,6 @@
+{
+  "name": "ALU-X: 8-Bit Computer Architecture Simulator",
+  "description": "Interactive 8-bit ALU and CPU architecture learning lab with live binary visualization, status flags, instruction decoding, Fetch-Decode-Execute simulation, quizzes, and the complete C11 source project downloadable as a ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
